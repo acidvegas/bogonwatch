@@ -1,4 +1,4 @@
-# last updated 1796547302 (Sun Dec  6 08:55:02 2026 GMT)
+# last updated 1796590501 (Sun Dec  6 20:55:01 2026 GMT)
 # Know your network!  Please rigorously test all filters!
 ::/10
 40::/11
@@ -47195,7 +47195,12 @@
 2001:df7:fa08::/45
 2001:df7:fa10::/44
 2001:df7:fa20::/43
-2001:df7:fa40::/42
+2001:df7:fa41::/48
+2001:df7:fa42::/47
+2001:df7:fa44::/46
+2001:df7:fa48::/45
+2001:df7:fa50::/44
+2001:df7:fa60::/43
 2001:df7:fa81::/48
 2001:df7:fa82::/47
 2001:df7:fa84::/46
